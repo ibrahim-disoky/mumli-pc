@@ -1,0 +1,37 @@
+# Models and downloaded weights
+models/
+*.bin
+*.ct2
+
+# Outputs and user files
+نتائج/
+results/
+*.txt.bak
+
+# Audio and video — never commit media
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.opus
+*.flac
+*.aac
+*.amr
+*.wma
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Local settings and logs
+config.json
+*.log
